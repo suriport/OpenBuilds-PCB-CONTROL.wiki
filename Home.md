@@ -1,4 +1,4 @@
-<p align="center"><img src="images/pcb-control-logo.png" alt="PCB-Control" width="320"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/suriport/OpenBuilds-PCB-CONTROL/images/pcb-control-logo.png" alt="PCB-Control" width="320"></p>
 
 # PCB-Control
 
