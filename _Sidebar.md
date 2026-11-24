@@ -1,5 +1,6 @@
 **Deutsch**
 - [[Home]]
+- [[Versionen]]
 - [[Gerber to G-code Wizard]]
 - [[Kamera und Set Cam Zero]]
 - [[Zugriffsschutz]]
@@ -10,6 +11,7 @@
 
 **English**
 - [[PCB-Control (English)]]
+- [[Releases]]
 - [[Gerber to G-code Wizard (English)]]
 - [[Camera and Set Cam Zero]]
 - [[Access Protection]]

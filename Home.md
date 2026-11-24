@@ -14,6 +14,8 @@ Höhenkarte, Makro-Manager, Origin-History usw.) und ergänzt sie um Werkzeuge f
 > ⚠️ PCB-Control steuert eine echte Maschine mit rotierendem Werkzeug. Neue Funktionen immer zuerst
 > ohne Werkzeug, mit hochgefahrenem Z und Hand am Not-Aus ausprobieren.
 
+**Aktuelle Version: [1.1.0](https://github.com/suriport/OpenBuilds-PCB-CONTROL/releases/latest)** (macOS, Intel) – Download und Änderungen: [[Versionen]]
+
 ## Neue Funktionen gegenüber GrooveControl
 
 | Funktion | Wo in der App | Seite |
@@ -34,7 +36,8 @@ Antworten auf häufige Fragen (z. B. „gnea“ in der Firmware-Anzeige): [[Hinw
 
 - Name „PCB-Control“ (Fenstertitel, `package.json`, App-ID `pcb.control`, mobile Jog-Seite).
   Intern bleibt `APP_NAME` = „Groove Control“, weil Makros darauf prüfen.
-- Die automatische Update-Suche ist standardmäßig **aus** (`enableUpdates: false`).
+- Die automatische Update-Suche ist standardmäßig **aus** (`enableUpdates: false`); eingeschaltet sucht sie
+  in den PCB-Control-Releases ([[Versionen]]).
 - Alle eigenen Erweiterungen liegen möglichst in eigenen Dateien (`app/js/pcb/`, `src/pcb2gcode.js`,
   `build/pcb-mac-x64.cjs`, `build/bundle-pcb2gcode.mjs`), damit Updates von GrooveControl leicht
   übernommen werden können.
