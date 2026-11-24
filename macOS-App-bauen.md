@@ -1,5 +1,7 @@
 # macOS-App bauen
 
+*[English version](Building-the-macOS-App)*
+
 PCB-Control kann lokal als Intel-macOS-App (`.dmg`) gebaut werden – ad-hoc signiert, ohne
 Apple-Entwicklerkonto, nichts wird veröffentlicht.
 

@@ -1,5 +1,7 @@
 # Kamera und Set Cam Zero
 
+*[English version](Camera-and-Set-Cam-Zero)*
+
 Eine an der Maschine montierte Webcam zeigt das Werkstück mit Fadenkreuz. Damit lässt sich der
 X/Y-Nullpunkt genau auf eine Marke, eine Bohrung oder die Platinenecke legen.
 

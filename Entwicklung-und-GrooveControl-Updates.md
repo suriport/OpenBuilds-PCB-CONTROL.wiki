@@ -1,5 +1,7 @@
 # Entwicklung und GrooveControl-Updates
 
+*[English version](Development-and-GrooveControl-Updates)*
+
 ## Starten
 
 ```bash

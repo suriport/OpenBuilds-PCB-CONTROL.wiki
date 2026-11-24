@@ -1,5 +1,7 @@
 # Gerber to G-code Wizard
 
+*[English version](Gerber-to-G-code-Wizard-(English))*
+
 Der Assistent wandelt die Fertigungsdateien einer Leiterplatte (Gerber und Excellon) direkt in
 PCB-Control in G-Code um. Dafür nutzt er das Kommandozeilenprogramm
 [pcb2gcode](https://github.com/pcb2gcode/pcb2gcode).

@@ -1,5 +1,7 @@
 # Kleinere Änderungen
 
+*[English version](Minor-Changes)*
+
 ## Dateidialog auf macOS ohne Filter
 
 Mit Dateityp-Filtern findet die Suche im macOS-Öffnen-Dialog keine Dateien (z. B. `*.nc`).

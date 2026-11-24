@@ -1,5 +1,7 @@
 # PCB-Control
 
+*[English version](PCB-Control-(English))*
+
 **PCB-Control** ist eine Host-Software für CNC-Maschinen mit **Grbl**, **grblHAL** und **FluidNC**
 (USB-Seriell oder Telnet/WLAN), angepasst an das **Fräsen von Leiterplatten**.
 

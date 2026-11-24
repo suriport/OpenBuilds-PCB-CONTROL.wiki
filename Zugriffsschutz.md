@@ -1,5 +1,7 @@
 # Zugriffsschutz
 
+*[English version](Access-Protection)*
+
 PCB-Control startet einen kleinen Webserver (Port 3020, sonst 3000/3200/3220), über den die
 Oberfläche mit dem Hauptprogramm spricht. Er ist auch für die mobile Jog-Seite im Netzwerk erreichbar.
 
