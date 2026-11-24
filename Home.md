@@ -21,6 +21,8 @@ Höhenkarte, Makro-Manager, Origin-History usw.) und ergänzt sie um Werkzeuge f
 | Schutz vor Zugriffen fremder Webseiten auf die Maschine | automatisch | [[Zugriffsschutz]] |
 | Kleinere Verbesserungen (macOS-Dateidialog, Tooltips auf macOS, Jog-Override-Fehler) | – | [[Kleinere Änderungen]] |
 
+Antworten auf häufige Fragen (z. B. „gnea“ in der Firmware-Anzeige): [[Hinweise und FAQ]]
+
 ## Für Entwickler
 
 - [[macOS-App bauen]] – lokale `.dmg` mit mitgeliefertem pcb2gcode

@@ -21,6 +21,8 @@ macro manager, origin history, etc.) and adds tools for making PCBs.
 | Protection against foreign web pages accessing the machine | automatic | [[Access Protection]] |
 | Minor improvements (macOS file dialog, tooltips on macOS, jog override bug) | – | [[Minor Changes]] |
 
+Answers to common questions (e.g. "gnea" in the firmware display): [[Notes and FAQ]]
+
 ## For developers
 
 - [[Building the macOS App]] – local `.dmg` with pcb2gcode included
