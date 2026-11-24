@@ -25,8 +25,10 @@ Jetzt gilt:
 - Ein ungültiger Wert während des Betriebs wird ignoriert, der letzte gültige Wert bleibt.
 - Gültig sind Zahlen von 1 bis 100 %.
 
-## Name und Updates
+## Name, Logo und Updates
 
 - Sichtbarer Name **PCB-Control** (Fenster, App, mobile Jog-Seite).
+- Eigenes Logo im Startbild (`app/js/pcb/splash.js`) und eigenes App-Icon; kein Groove-Control-Logo in der Titelleiste.
+- Help & Troubleshooting: **PCB Control** führt zum GitHub-Repo, **PCB Control Docs** zu diesem Wiki; Groove Forum entfernt.
 - Die automatische Update-Suche beim Start ist **aus**, damit nicht versehentlich eine GrooveControl-Version
   über PCB-Control installiert wird.

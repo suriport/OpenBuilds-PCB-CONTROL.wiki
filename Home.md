@@ -1,3 +1,5 @@
+<p align="center"><img src="images/pcb-control-logo.png" alt="PCB-Control" width="320"></p>
+
 # PCB-Control
 
 *[English version](PCB-Control-(English))*

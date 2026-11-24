@@ -45,6 +45,8 @@ Result: `dist-pcb/PCB-Control-<version>.dmg`
 
 The app has the camera entitlement (`build/entitlements.mac.plist`) for [[Camera and Set Cam Zero]].
 
+The app icon comes from `build/pcb/icon.icns` (made from the PCB-Control icon); `build/pcb-mac-x64.cjs` sets it for the app and the `.dmg`.
+
 ## Note
 
 Since the app is not notarized, start it the first time with right-click → *Open*.
