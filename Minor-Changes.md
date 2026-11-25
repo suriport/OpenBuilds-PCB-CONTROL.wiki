@@ -29,5 +29,7 @@ Now:
 - Visible name **PCB-Control** (windows, app, mobile jog page).
 - Own logo on the start screen (`app/js/pcb/splash.js`) and own app icon; no Groove Control logo in the title bar.
 - Help & Troubleshooting: **PCB Control** opens the GitHub repo, **PCB Control Docs** this wiki; Groove Forum removed.
+- Heightmap → Documentation opens the [[Heightmap]] page in this wiki.
+- Own tray icons (Windows/Linux) and "Quit PCB-Control" in the tray or Dock menu.
 - The automatic update check on startup is **off** by default (Settings → "Check for updates on startup").
   It looks at the PCB-Control releases, no longer at GrooveControl – see [[Releases]].
